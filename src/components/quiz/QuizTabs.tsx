@@ -33,7 +33,7 @@ export function QuizTabs({ active, completedCount, allCount, onChange }: QuizTab
             )}
           >
             {label}
-            <Badge variant={isActive ? "default" : "muted"} className="text-sm">
+            <Badge variant={isActive ? "default" : "secondary"} className="text-sm">
               {count}
             </Badge>
           </button>

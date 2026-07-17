@@ -43,11 +43,7 @@ export function ResultsModal({
 
   return (
     <Dialog open={open}>
-      <DialogContent
-        className="max-w-md"
-        onInteractOutside={(e) => e.preventDefault()}
-        onEscapeKeyDown={(e) => e.preventDefault()}
-      >
+      <DialogContent className="max-w-md" >
         <div className="flex flex-col items-center gap-2 text-center">
           <span className="flex h-16 w-16 items-center justify-center rounded-full bg-brand-maroon">
             <Icon className="h-8 w-8 text-brand-redAlt" />
@@ -56,7 +52,7 @@ export function ResultsModal({
           <DialogDescription>{quizTitle}</DialogDescription>
         </div>
 
-        <div className="mt-4 rounded-lg border bg-background/40 p-5 dark:bg-black/30">
+        <div className="mt-4 rounded-lg border  p-5 dark:bg-black/30">
           <div className="flex items-center justify-between">
             <h4 className="font-bold text-foreground">Quiz Results</h4>
             <span className="flex items-center gap-2 font-semibold text-brand-redAlt">
